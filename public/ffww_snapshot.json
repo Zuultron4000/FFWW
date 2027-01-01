@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:00:13.929Z",
+  "updated_at": "2027-01-01T15:37:50.987Z",
   "leagues": [
     {
       "league_name": "Abusement Park",
@@ -1258,6 +1258,7 @@
           "offseason_adds": 1,
           "leg": 17,
           "reserve_slots": 1,
+          "was_auto_archived": 1,
           "reserve_allow_cov": 1,
           "daily_waivers_last_ran": 27
         },
